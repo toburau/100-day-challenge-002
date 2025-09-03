@@ -1,1 +1,16 @@
 # 100-day-challenge-002
+## 今回のテーマ：Unreal Engineを使用してGitHubに登録する
+
+GitHubにUnreal Engineのプロジェクトを登録するときに必要なファイルについて知る
+
+UE5のチュートリアルの Stack O Bot を利用
+
+WindowsにつなげたDualSense Controllerで動かそうとしたが動かない  
+Unreal EngineではXInputとして認識されるデバイスでないといけない  
+DualSense ControllerはDirectInputとして認識されている
+
+DS4Windowsというツールを使ってDualSense ControllerをXInputとして認識させる
+
+GitHubの無料プランでは1リポジトリあたり1GB未満。1ファイル100MBまでという制限がある
+
+今回のチュートリアルでは100MBを超えるファイルがあったのでGitHubにあげることは断念
